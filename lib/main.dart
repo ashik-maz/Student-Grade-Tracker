@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'providers/grade_provider.dart';
 import 'theme/app_theme.dart';
-import 'widgets/dashboard_shell.dart';
+import 'screens/splash_screen.dart';
 
 void main() {
   runApp(
@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
       themeMode: gradeProvider.themeMode,
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
-      home: const DashboardShell(),
+      home: const SplashScreen(),
     );
   }
 }
