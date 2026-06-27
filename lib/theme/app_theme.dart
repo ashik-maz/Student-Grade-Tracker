@@ -136,7 +136,7 @@ class AppTheme {
             ),
           ),
       appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.transparent,
+        backgroundColor: Color(0xFF13131A),
         elevation: 0,
         centerTitle: true,
         iconTheme: IconThemeData(color: Colors.white),
